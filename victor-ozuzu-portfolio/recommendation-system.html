@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Voltaic Plug — Victor Ozuzu</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .case-study-image {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      margin: 30px 0 40px;
+      border: 1px solid var(--line);
+    }
+    .tech-stack-list {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 15px;
+    }
+    .tech-stack-list span {
+      border: 1px solid var(--line);
+      padding: 6px 12px;
+      border-radius: 30px;
+      font-size: 11px;
+      font-family: var(--mono);
+      color: var(--olive);
+    }
+  </style>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="../index.html">VO<span>.</span></a>
+      <nav class="navigation"><a href="../index.html#work">Back to work ↗</a></nav>
+    </header>
+    
+    <main class="section content-section" style="padding-bottom: 50px;">
+      <div class="section-heading">
+        <span class="section-number">PROJECT 02 / CASE STUDY</span>
+        <h2>Voltaic Plug</h2>
+      </div>
+      
+      <div class="about-content">
+        <p class="large-copy">An AI-powered e-commerce platform featuring an attention-aware recommendation system driven by game theory.</p>
+        
+        <img src="../images/adaptive-recommendation.png" alt="Voltaic Plug Interface" class="case-study-image">
+
+        <p><strong>Overview</strong><br>
+        Voltaic Plug is a fully functional e-commerce storefront built to demonstrate a smarter way of recommending products. Instead of relying on basic "you bought this, so buy that" logic, the system uses an Adaptive Recommendation Engine. It analyzes user behavior—such as time spent, scroll depth, and skip behavior—to estimate attention levels and serve dynamic, relevant product recommendations.</p>
+
+        <h3 style="margin-top: 40px; font-size: 20px;">The AI & Game Theory Engine</h3>
+        <p>As seen in the live developer console, the recommendation engine operates using two core strategies:</p>
+        <ul style="color: var(--muted); font-size: 14px; line-height: 1.8; padding-left: 20px; margin-bottom: 40px;">
+          <li><strong>Attention Scoring:</strong> The system continuously calculates an attention score (Low, Medium, High) based on user interaction. If attention is low, it dynamically adjusts its strategy.</li>
+          <li><strong>Game Theory Decision Making:</strong> The system uses game theory to make decisions. For example, if a user is showing low attention towards a specific category (e.g., Smartphones), the engine triggers an "explore_new_category" strategy to show them something entirely different (like Laptops or Audio) to re-engage them.</li>
+        </ul>
+
+        <p><strong>My contribution</strong><br>
+        Built the entire full-stack application. This includes the Python/Flask backend, training and integrating the XGBoost machine learning model to predict user behavior, implementing the game-theory logic to calculate real-time rankings, and developing the clean, responsive JavaScript frontend (Voltaic).</p>
+        
+        <p><strong>Technology</strong><br></p>
+        <div class="tech-stack-list">
+          <span>Python</span>
+          <span>Flask</span>
+          <span>XGBoost</span>
+          <span>HTML/CSS</span>
+          <span>JavaScript</span>
+          <span>Machine Learning</span>
+        </div>
+
+        <p style="margin-top: 40px;"><strong>Links</strong><br>
+        <a href="https://voltaicplug.onrender.com/" target="_blank" rel="noopener" style="color: var(--olive); text-decoration: underline; font-size: 15px;">Visit the Live Site ↗</a>
+        </p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
